@@ -2,13 +2,12 @@
 <article class="pub-card" data-selected="{{ pub.selected }}" data-topic="{{ pub.topic }}" data-year="{{ pub.year }}">
   <div class="pub-card__media">
     <div class="pub-card__thumb">
-      <span class="pub-badge pub-badge--{{ pub.badge_type }}">{{ pub.venue_short }}</span>
       <img src="{{ pub.image }}" alt="{{ pub.title | escape }}" loading="lazy" decoding="async">
     </div>
   </div>
   <div class="pub-card__body">
     <h3 class="pub-card__title">
-      <a href="{{ pub.paper_url }}" target="_blank" rel="noopener noreferrer">{{ pub.title }}</a>
+      <span class="pub-badge pub-badge--{{ pub.badge_type }}">{{ pub.venue_short }}</span><a href="{{ pub.paper_url }}" target="_blank" rel="noopener noreferrer">{{ pub.title }}</a>
     </h3>
     <p class="pub-card__authors">
       {{ pub.authors }}{% if pub.note %} <span class="pub-card__note">({{ pub.note }})</span>{% endif %}

@@ -1,0 +1,45 @@
+name: Site Validation
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.2'
+          bundler-cache: true
+
+      - name: Validate YAML data and local publication assets
+        run: |
+          ruby -ryaml -e '
+            (["_config.yml"] + Dir["_data/*.yml"] + Dir[".github/workflows/*.yaml"]).each do |file|
+              YAML.load_file(file)
+              puts "OK YAML: #{file}"
+            end
+            pubs = YAML.load_file("_data/publications.yml")
+            pubs.each do |pub|
+              %w[image pdf_url].each do |field|
+                val = pub[field]
+                next unless val && val.start_with?("/")
+                local = val.sub(%r{^/}, "")
+                raise "Missing asset #{local} for #{pub["id"]}" unless File.exist?(local)
+              end
+            end
+            puts "Verified #{pubs.length} publications and all local assets."
+          '
+
+      - name: Validate JavaScript syntax
+        run: node --check assets/js/site-enhancements.js
+
+      - name: Build Jekyll site
+        run: bundle exec jekyll build --strict_front_matter

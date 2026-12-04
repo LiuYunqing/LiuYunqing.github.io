@@ -14,7 +14,84 @@
     });
   }
 
-  /* 2. Publications Filter (Selected / All + Topic Pills) */
+  /* 2. Native Greedy Navigation (replaces jQuery greedy-navigation) */
+  var nav = document.getElementById('site-nav');
+  if (nav) {
+    var navBtn = nav.querySelector('button');
+    var vlinks = nav.querySelector('.visible-links');
+    var hlinks = nav.querySelector('.hidden-links');
+    var breaks = [];
+
+    function updateNav() {
+      if (!navBtn || !vlinks || !hlinks) return;
+      var availableSpace = navBtn.classList.contains('hidden')
+        ? nav.offsetWidth
+        : nav.offsetWidth - navBtn.offsetWidth - 16;
+
+      if (vlinks.scrollWidth > availableSpace && vlinks.children.length > 1) {
+        breaks.push(vlinks.scrollWidth);
+        hlinks.insertBefore(vlinks.lastElementChild, hlinks.firstElementChild);
+        if (navBtn.classList.contains('hidden')) {
+          navBtn.classList.remove('hidden');
+        }
+        updateNav();
+      } else if (breaks.length > 0 && availableSpace > breaks[breaks.length - 1] && hlinks.children.length > 0) {
+        vlinks.appendChild(hlinks.firstElementChild);
+        breaks.pop();
+        updateNav();
+      }
+
+      if (hlinks.children.length === 0) {
+        navBtn.classList.add('hidden');
+        hlinks.classList.add('hidden');
+        navBtn.classList.remove('close');
+      } else {
+        navBtn.classList.remove('hidden');
+      }
+    }
+
+    if (navBtn && hlinks) {
+      navBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        hlinks.classList.toggle('hidden');
+        navBtn.classList.toggle('close');
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!nav.contains(e.target)) {
+          hlinks.classList.add('hidden');
+          navBtn.classList.remove('close');
+        }
+      });
+    }
+
+    window.addEventListener('resize', updateNav);
+    window.addEventListener('load', updateNav);
+    updateNav();
+  }
+
+  /* 3. Mobile Sidebar Links Toggle (replaces jQuery author-urls dropdown) */
+  var urlsWrapper = document.querySelector('.author__urls-wrapper');
+  if (urlsWrapper) {
+    var mobileLinksBtn = urlsWrapper.querySelector('button');
+    var urlsList = urlsWrapper.querySelector('.author__urls');
+    if (mobileLinksBtn && urlsList) {
+      mobileLinksBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        urlsList.classList.toggle('is-open');
+        mobileLinksBtn.classList.toggle('open');
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!urlsWrapper.contains(e.target)) {
+          urlsList.classList.remove('is-open');
+          mobileLinksBtn.classList.remove('open');
+        }
+      });
+    }
+  }
+
+  /* 4. Publications Filter (Selected / All + Topic Pills) */
   var pubList = document.getElementById('pub-list');
   if (pubList) {
     var cards = Array.prototype.slice.call(pubList.querySelectorAll('.pub-card'));
@@ -72,8 +149,32 @@
     applyFilter();
   }
 
-  /* 3. BibTeX Toggle */
+  /* 5. Deferred ClustrMaps Globe (Desktop only, after page load) */
+  var globeHost = document.querySelector('[data-clustrmaps-src]');
+  if (globeHost) {
+    function mountGlobe() {
+      if (window.innerWidth < 1024 || globeHost.dataset.loaded === 'true') return;
+      globeHost.dataset.loaded = 'true';
+      var script = document.createElement('script');
+      script.type = 'text/javascript';
+      script.id = 'clstr_globe';
+      script.async = true;
+      script.src = globeHost.getAttribute('data-clustrmaps-src');
+      globeHost.appendChild(script);
+    }
+
+    window.addEventListener('load', function () {
+      if ('requestIdleCallback' in window) {
+        window.requestIdleCallback(mountGlobe, { timeout: 2500 });
+      } else {
+        setTimeout(mountGlobe, 800);
+      }
+    });
+  }
+
+  /* 6. Global Delegated Click & Keyboard Handlers */
   document.addEventListener('click', function (e) {
+    /* BibTeX Toggle */
     var toggleBtn = e.target.closest('[data-bibtex-toggle]');
     if (toggleBtn) {
       var targetId = toggleBtn.getAttribute('data-bibtex-toggle');
@@ -91,7 +192,7 @@
       return;
     }
 
-    /* 4. Copy BibTeX */
+    /* Copy BibTeX */
     var copyBtn = e.target.closest('[data-copy-target]');
     if (copyBtn) {
       var codeEl = document.getElementById(copyBtn.getAttribute('data-copy-target'));
@@ -109,7 +210,7 @@
       return;
     }
 
-    /* 5. Copy Email */
+    /* Copy Email */
     var emailBtn = e.target.closest('[data-copy-email]');
     if (emailBtn) {
       triggerCopyEmail(emailBtn);

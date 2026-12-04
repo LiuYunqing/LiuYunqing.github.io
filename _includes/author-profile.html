@@ -8,9 +8,12 @@
 
   <div class="author__avatar">
     {% if author.avatar contains "://" %}
-      <img src="{{ author.avatar }}" alt="{{ author.name }}" itemprop="image">
+      <img src="{{ author.avatar }}" alt="{{ author.name }}" width="156" height="156" fetchpriority="high" itemprop="image">
     {% else %}
-      <img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}" itemprop="image">
+      <picture>
+        <source srcset="{{ base_path }}/images/profile.webp" type="image/webp">
+        <img src="{{ base_path }}/images/profile.jpg" class="author__avatar" alt="{{ author.name }}" width="156" height="156" fetchpriority="high" itemprop="image">
+      </picture>
     {% endif %}
   </div>
 
@@ -20,7 +23,7 @@
   </div>
 
   <div class="author__urls-wrapper">
-    <button class="btn btn--inverse">Links</button>
+    <button type="button" class="btn btn--inverse">Links</button>
     <ul class="author__urls social-icons">
       {% if author.location %}
         <li class="author__meta-item"><i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i> {{ author.location }}</li>
@@ -51,7 +54,5 @@
     </ul>
   </div>
 
-  <div class="sidebar__globe" aria-hidden="true">
-    <script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=iELi_Mj4-V4VIhGVw-67Bcp7_5aSirIUMRdgrGI6cT0"></script>
-  </div>
+  <div class="sidebar__globe" aria-hidden="true" data-clustrmaps-src="https://clustrmaps.com/globe.js?d=iELi_Mj4-V4VIhGVw-67Bcp7_5aSirIUMRdgrGI6cT0"></div>
 </div>

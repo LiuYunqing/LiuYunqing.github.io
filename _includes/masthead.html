@@ -13,7 +13,16 @@
             {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            {% assign is_active = false %}
+            {% unless link.url contains 'http' or link.url contains '#' or link.url == '/' %}
+              {% assign link_len = link.url | size %}
+              {% assign page_prefix = page.url | slice: 0, link_len %}
+              {% assign page_with_slash = page.url | append: '/' %}
+              {% if page.url == link.url or page_prefix == link.url or page_with_slash == link.url %}
+                {% assign is_active = true %}
+              {% endif %}
+            {% endunless %}
+            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}"{% if is_active %} class="is-active" aria-current="page"{% endif %}>{{ link.title }}</a></li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden"></ul>
