@@ -1,25 +1,16 @@
-# main links links
+# Main navigation links
 main:
-#   - title: "Publications"
-#     url: /publications/  
+  - title: "Publications"
+    url: /#publications
+
+  - title: "Experience"
+    url: /#experience
 
   - title: "Awards"
     url: /awards/
 
   - title: "Talks"
-    url: /talks/  
+    url: /talks/
 
   - title: "Teaching"
-    url: /teaching/ 
-
-  # - title: "Experience"
-  #   url: /experience/
-        
-  # - title: "Blogs"
-  #   url: /blogs/
-    
-#   - title: "CV"
-#     url: /cv/
-    
-#   - title: "Guide"
-#     url: /markdown/
+    url: /teaching/

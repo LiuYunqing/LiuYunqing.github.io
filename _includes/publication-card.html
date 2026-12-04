@@ -1,0 +1,63 @@
+{% assign pub = include.pub %}
+<article class="pub-card" data-selected="{{ pub.selected }}" data-topic="{{ pub.topic }}" data-year="{{ pub.year }}">
+  <div class="pub-card__media">
+    <div class="pub-card__thumb">
+      <span class="pub-badge pub-badge--{{ pub.badge_type }}">{{ pub.venue_short }}</span>
+      <img src="{{ pub.image }}" alt="{{ pub.title | escape }}" loading="lazy" decoding="async">
+    </div>
+  </div>
+  <div class="pub-card__body">
+    <h3 class="pub-card__title">
+      <a href="{{ pub.paper_url }}" target="_blank" rel="noopener noreferrer">{{ pub.title }}</a>
+    </h3>
+    <p class="pub-card__authors">
+      {{ pub.authors }}{% if pub.note %} <span class="pub-card__note">({{ pub.note }})</span>{% endif %}
+    </p>
+    <p class="pub-card__venue">{{ pub.venue }}</p>
+    <div class="pub-card__links">
+      {% if pub.paper_url %}
+        <a class="pub-btn pub-btn--primary" href="{{ pub.paper_url }}" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-file-alt" aria-hidden="true"></i> Paper
+        </a>
+      {% endif %}
+      {% if pub.arxiv_id %}
+        <a class="pub-btn" href="https://arxiv.org/abs/{{ pub.arxiv_id }}" target="_blank" rel="noopener noreferrer">
+          <i class="ai ai-arxiv" aria-hidden="true"></i> arXiv:{{ pub.arxiv_id }}
+        </a>
+      {% endif %}
+      {% if pub.pdf_url %}
+        <a class="pub-btn" href="{{ pub.pdf_url }}" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-file-pdf" aria-hidden="true"></i> PDF
+        </a>
+      {% endif %}
+      {% if pub.code_url %}
+        <a class="pub-btn" href="{{ pub.code_url }}" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-github" aria-hidden="true"></i> Code
+        </a>
+      {% endif %}
+      {% if pub.extra_links %}
+        {% for link in pub.extra_links %}
+          <a class="pub-btn" href="{{ link.url }}" target="_blank" rel="noopener noreferrer">
+            <i class="fas fa-external-link-alt" aria-hidden="true"></i> {{ link.label }}
+          </a>
+        {% endfor %}
+      {% endif %}
+      {% if pub.bibtex %}
+        <button type="button" class="pub-btn pub-btn--bibtex" data-bibtex-toggle="bib-{{ pub.id }}" aria-expanded="false">
+          <i class="fas fa-quote-right" aria-hidden="true"></i> BibTeX
+        </button>
+      {% endif %}
+    </div>
+    {% if pub.bibtex %}
+      <div id="bib-{{ pub.id }}" class="pub-bibtex" hidden>
+        <div class="pub-bibtex__header">
+          <span>BibTeX</span>
+          <button type="button" class="pub-bibtex__copy" data-copy-target="bib-code-{{ pub.id }}">
+            <i class="fas fa-copy" aria-hidden="true"></i> Copy
+          </button>
+        </div>
+        <pre><code id="bib-code-{{ pub.id }}">{{ pub.bibtex | strip | escape }}</code></pre>
+      </div>
+    {% endif %}
+  </div>
+</article>

@@ -2,15 +2,37 @@
 layout: archive
 permalink: /teaching/
 title: "Teaching"
+description: "Teaching Assistant experience at The Hong Kong Polytechnic University (PolyU)."
 author_profile: true
 redirect_from:
   - /teaching
 ---
-## Teaching Assistant at PolyU: 
-+ <strong style="color: #D56D53">[Fall 2025]</strong> COMP5565: Decentralised Apps Fundamentals and Development
-+ <strong style="color: #D56D53">[Spring 2025]</strong> COMP3512: Legal Aspects Professionalism and Ethics of Computing
-+ <strong style="color: #D56D53">[Fall 2024]</strong> MM5413: Business Forecasting
-+ <strong style="color: #D56D53">[Fall 2024]</strong> COMP5511: Artificial Intelligence Concepts
-+ <strong style="color: #D56D53">[Spring 2024]</strong> COMP5511: Artificial Intelligence Concepts
-+ <strong style="color: #D56D53">[Fall 2023]</strong> COMP5511: Artificial Intelligence Concepts
 
+<h2 class="section-heading">Teaching Assistant · The Hong Kong Polytechnic University</h2>
+
+<ul class="clean-list">
+  <li class="clean-list__item">
+    <span class="clean-list__year">Fall 2025</span>
+    <span class="clean-list__text"><strong>COMP5565</strong>: Decentralised Apps Fundamentals and Development</span>
+  </li>
+  <li class="clean-list__item">
+    <span class="clean-list__year">Spring 2025</span>
+    <span class="clean-list__text"><strong>COMP3512</strong>: Legal Aspects, Professionalism and Ethics of Computing</span>
+  </li>
+  <li class="clean-list__item">
+    <span class="clean-list__year">Fall 2024</span>
+    <span class="clean-list__text"><strong>MM5413</strong>: Business Forecasting</span>
+  </li>
+  <li class="clean-list__item">
+    <span class="clean-list__year">Fall 2024</span>
+    <span class="clean-list__text"><strong>COMP5511</strong>: Artificial Intelligence Concepts</span>
+  </li>
+  <li class="clean-list__item">
+    <span class="clean-list__year">Spring 2024</span>
+    <span class="clean-list__text"><strong>COMP5511</strong>: Artificial Intelligence Concepts</span>
+  </li>
+  <li class="clean-list__item">
+    <span class="clean-list__year">Fall 2023</span>
+    <span class="clean-list__text"><strong>COMP5511</strong>: Artificial Intelligence Concepts</span>
+  </li>
+</ul>

@@ -1,0 +1,279 @@
+- id: unlocking-2026
+  title: "Unlocking Multimodal Protein Language Models at Inference Time"
+  authors: "Yi Zhou, Qipeng Wang, <strong>Yunqing Liu</strong>, Jun Xia, Qing Li, Wenqi Fan"
+  venue: "The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)"
+  venue_short: "EMNLP 2026"
+  year: 2026
+  badge_type: "conf"
+  selected: false
+  topic: "protein"
+  image: "/images/papers/unlocking.webp"
+  paper_url: "https://arxiv.org/abs/2608.25855"
+  arxiv_id: "2608.25855"
+  bibtex: |
+    @inproceedings{zhou2026unlocking,
+      title     = {Unlocking Multimodal Protein Language Models at Inference Time},
+      author    = {Zhou, Yi and Wang, Qipeng and Liu, Yunqing and Xia, Jun and Li, Qing and Fan, Wenqi},
+      booktitle = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP)},
+      year      = {2026}
+    }
+
+- id: goflow-2026
+  title: "Geometric Flow Matching for Molecular Conformation Generation via Manifold Decomposition"
+  authors: "<strong>Yunqing Liu</strong>, Yi Zhou, Wenqi Fan"
+  venue: "arXiv Preprint"
+  venue_short: "arXiv"
+  year: 2026
+  badge_type: "preprint"
+  selected: true
+  topic: "molecule"
+  image: "/images/papers/goflow.webp"
+  paper_url: "https://arxiv.org/abs/2605.25577"
+  arxiv_id: "2605.25577"
+  bibtex: |
+    @article{liu2026goflow,
+      title   = {Geometric Flow Matching for Molecular Conformation Generation via Manifold Decomposition},
+      author  = {Liu, Yunqing and Zhou, Yi and Fan, Wenqi},
+      journal = {arXiv preprint arXiv:2605.25577},
+      year    = {2026}
+    }
+
+- id: demol-2026
+  title: "Enhancing Molecular Property Predictions by Learning from Bond Modelling and Interactions"
+  authors: "<strong>Yunqing Liu</strong>, Yi Zhou, Wenqi Fan"
+  venue: "The Fourteenth International Conference on Learning Representations (ICLR 2026)"
+  venue_short: "ICLR 2026"
+  year: 2026
+  badge_type: "conf"
+  selected: true
+  topic: "molecule"
+  image: "/images/papers/demol.webp"
+  paper_url: "https://openreview.net/forum?id=S4bJQ4p9hx"
+  arxiv_id: "2603.00568"
+  bibtex: |
+    @inproceedings{liu2026demol,
+      title     = {Enhancing Molecular Property Predictions by Learning from Bond Modelling and Interactions},
+      author    = {Liu, Yunqing and Zhou, Yi and Fan, Wenqi},
+      booktitle = {The Fourteenth International Conference on Learning Representations (ICLR)},
+      year      = {2026}
+    }
+
+- id: hd-prot-2026
+  title: "HD-Prot: A Protein Language Model for Joint Sequence-Structure Modeling with Continuous Structure Tokens"
+  authors: "Yi Zhou, Haohao Qu, <strong>Yunqing Liu</strong>, Shanru Lin, Le Song, Wenqi Fan"
+  venue: "32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2026)"
+  venue_short: "KDD 2026"
+  year: 2026
+  badge_type: "conf"
+  selected: false
+  topic: "protein"
+  image: "/images/papers/hd-prot.webp"
+  paper_url: "https://arxiv.org/abs/2512.15133"
+  arxiv_id: "2512.15133"
+  bibtex: |
+    @inproceedings{zhou2026hdprot,
+      title     = {HD-Prot: A Protein Language Model for Joint Sequence-Structure Modeling with Continuous Structure Tokens},
+      author    = {Zhou, Yi and Qu, Haohao and Liu, Yunqing and Lin, Shanru and Song, Le and Fan, Wenqi},
+      booktitle = {Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)},
+      year      = {2026}
+    }
+
+- id: tomg-2026
+  title: "Speak-to-Structure: Evaluating LLMs in Open-domain Natural Language-Driven Molecule Generation"
+  authors: "Jiatong Li, Junxian Li, <strong>Yunqing Liu</strong>, Dongzhan Zhou, Qing Li"
+  venue: "32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2026)"
+  venue_short: "KDD 2026"
+  year: 2026
+  badge_type: "conf"
+  selected: false
+  topic: "molecule"
+  image: "/images/papers/tomg.webp"
+  paper_url: "https://arxiv.org/abs/2412.14642"
+  arxiv_id: "2412.14642"
+  bibtex: |
+    @inproceedings{li2026speak,
+      title     = {Speak-to-Structure: Evaluating LLMs in Open-domain Natural Language-Driven Molecule Generation},
+      author    = {Li, Jiatong and Li, Junxian and Liu, Yunqing and Zhou, Dongzhan and Li, Qing},
+      booktitle = {Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)},
+      year      = {2026}
+    }
+
+- id: molreflect-2026
+  title: "MolReFlect: Towards In-Context Fine-grained Alignments between Molecules and Texts"
+  authors: "Jiatong Li, <strong>Yunqing Liu</strong>, Wei Liu, Jingdi Le, Di Zhang, Wenqi Fan, Dongzhan Zhou, Yuqiang Li, Qing Li"
+  venue: "IEEE Transactions on Knowledge and Data Engineering (TKDE 2026)"
+  venue_short: "TKDE 2026"
+  year: 2026
+  badge_type: "journal"
+  selected: false
+  topic: "molecule"
+  image: "/images/papers/molreflect.webp"
+  paper_url: "https://arxiv.org/abs/2411.14721"
+  arxiv_id: "2411.14721"
+  bibtex: |
+    @article{li2026molreflect,
+      title   = {MolReFlect: Towards In-Context Fine-grained Alignments between Molecules and Texts},
+      author  = {Li, Jiatong and Liu, Yunqing and Liu, Wei and Le, Jingdi and Zhang, Di and Fan, Wenqi and Zhou, Dongzhan and Li, Yuqiang and Li, Qing},
+      journal = {IEEE Transactions on Knowledge and Data Engineering (TKDE)},
+      year    = {2026}
+    }
+
+- id: glprotein-2025
+  title: "GLProtein: Global-and-Local Structure Aware Protein Representation Learning"
+  authors: "<strong>Yunqing Liu</strong>, Wenqi Fan, Xiaoyong Wei, Qing Li"
+  venue: "Findings of the Association for Computational Linguistics: EMNLP 2025"
+  venue_short: "EMNLP 2025"
+  year: 2025
+  badge_type: "conf"
+  selected: true
+  topic: "protein"
+  image: "/images/papers/glprotein.webp"
+  paper_url: "https://aclanthology.org/2025.findings-emnlp.233/"
+  arxiv_id: "2506.06294"
+  bibtex: |
+    @inproceedings{liu2025glprotein,
+      title     = {GLProtein: Global-and-Local Structure Aware Protein Representation Learning},
+      author    = {Liu, Yunqing and Fan, Wenqi and Wei, Xiaoyong and Li, Qing},
+      booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2025},
+      year      = {2025}
+    }
+
+- id: llm4rec-2024
+  title: "Recommender Systems in the Era of Large Language Models (LLMs)"
+  authors: "Wenqi Fan, Zihuai Zhao, Jiatong Li, <strong>Yunqing Liu</strong>, Xiaowei Mei, Yiqi Wang, Jiliang Tang, Qing Li"
+  venue: "IEEE Transactions on Knowledge and Data Engineering (TKDE 2024)"
+  venue_short: "TKDE 2024"
+  year: 2024
+  badge_type: "journal"
+  selected: false
+  topic: "llm"
+  image: "/images/papers/llm4rec.webp"
+  paper_url: "https://ieeexplore.ieee.org/document/10506571/"
+  arxiv_id: "2307.02046"
+  pdf_url: "/files/LLM4Rec.pdf"
+  extra_links:
+    - label: "Tutorial"
+      url: "https://advanced-recommender-systems.github.io/llms_rec_tutorial/"
+  bibtex: |
+    @article{fan2024recommender,
+      title   = {Recommender Systems in the Era of Large Language Models (LLMs)},
+      author  = {Fan, Wenqi and Zhao, Zihuai and Li, Jiatong and Liu, Yunqing and Mei, Xiaowei and Wang, Yiqi and Tang, Jiliang and Li, Qing},
+      journal = {IEEE Transactions on Knowledge and Data Engineering (TKDE)},
+      year    = {2024}
+    }
+
+- id: molregpt-2024
+  title: "Empowering Molecule Discovery for Molecule-Caption Translation with Large Language Models: A ChatGPT Perspective"
+  authors: "Jiatong Li, <strong>Yunqing Liu*</strong>, Wenqi Fan, Xiao-Yong Wei, Hui Liu, Jiliang Tang, Qing Li"
+  note: "*Corresponding Author"
+  venue: "IEEE Transactions on Knowledge and Data Engineering (TKDE 2024)"
+  venue_short: "TKDE 2024"
+  year: 2024
+  badge_type: "journal"
+  selected: true
+  topic: "molecule"
+  image: "/images/papers/molregpt.webp"
+  paper_url: "https://dl.acm.org/doi/abs/10.1109/TKDE.2024.3393356"
+  arxiv_id: "2306.06615"
+  pdf_url: "/files/MolReGPT.pdf"
+  code_url: "https://github.com/phenixace/MolReGPT"
+  bibtex: |
+    @article{li2024molregpt,
+      title   = {Empowering Molecule Discovery for Molecule-Caption Translation with Large Language Models: A ChatGPT Perspective},
+      author  = {Li, Jiatong and Liu, Yunqing and Fan, Wenqi and Wei, Xiao-Yong and Liu, Hui and Tang, Jiliang and Li, Qing},
+      journal = {IEEE Transactions on Knowledge and Data Engineering (TKDE)},
+      year    = {2024}
+    }
+
+- id: graph-diffusion-2023
+  title: "Generative Diffusion Models on Graphs: Methods and Applications"
+  authors: "Chengyi Liu, Wenqi Fan, <strong>Yunqing Liu</strong>, Jiatong Li, Hang Li, Hui Liu, Jiliang Tang, Qing Li"
+  venue: "Proceedings of the Thirty-Second International Joint Conference on Artificial Intelligence (IJCAI 2023)"
+  venue_short: "IJCAI 2023"
+  year: 2023
+  badge_type: "conf"
+  selected: false
+  topic: "llm"
+  image: "/images/papers/graph-diffusion.webp"
+  paper_url: "https://www.ijcai.org/proceedings/2023/751"
+  arxiv_id: "2302.02591"
+  pdf_url: "/files/Diffusion_Survey.pdf"
+  code_url: "https://github.com/ChengyiLIU-cs/Generative-Diffusion-Models-on-Graphs"
+  extra_links:
+    - label: "Poster"
+      url: "/files/diffusion_survey_poster.pdf"
+  bibtex: |
+    @inproceedings{liu2023generative,
+      title     = {Generative Diffusion Models on Graphs: Methods and Applications},
+      author    = {Liu, Chengyi and Fan, Wenqi and Liu, Yunqing and Li, Jiatong and Li, Hang and Liu, Hui and Tang, Jiliang and Li, Qing},
+      booktitle = {Proceedings of the Thirty-Second International Joint Conference on Artificial Intelligence (IJCAI)},
+      year      = {2023}
+    }
+
+- id: t2t-robust-2023
+  title: "Improving User Controlled Table-To-Text Generation Robustness"
+  authors: "Hanxu Hu, <strong>Yunqing Liu</strong>, Zhongyi Yu, Laura Perez-Beltrachini"
+  venue: "Findings of the Association for Computational Linguistics: EACL 2023"
+  venue_short: "EACL 2023"
+  year: 2023
+  badge_type: "conf"
+  selected: false
+  topic: "llm"
+  image: "/images/papers/t2t-robust.webp"
+  paper_url: "https://aclanthology.org/2023.findings-eacl.175/"
+  arxiv_id: "2302.09820"
+  pdf_url: "/files/T2TRobust.pdf"
+  code_url: "https://github.com/hanxuhu/controllT2Trobust"
+  bibtex: |
+    @inproceedings{hu2023improving,
+      title     = {Improving User Controlled Table-To-Text Generation Robustness},
+      author    = {Hu, Hanxu and Liu, Yunqing and Yu, Zhongyi and Perez-Beltrachini, Laura},
+      booktitle = {Findings of the Association for Computational Linguistics: EACL 2023},
+      year      = {2023}
+    }
+
+- id: orglett-2021
+  title: "Late-Stage Photoredox C–H Amidation of N-Unprotected Indole Derivatives: Access to N-(Indol-2-yl)amides"
+  authors: "Yue Weng, Bo Ding, <strong>Yunqing Liu</strong>, Chunlan Song, Lo-Ying Chan, Chien-Wei Chiang"
+  venue: "Organic Letters, 2021, 23(7), 2710–2714"
+  venue_short: "Org. Lett."
+  year: 2021
+  badge_type: "journal"
+  selected: false
+  topic: "chemistry"
+  image: "/images/papers/orglett-2021.webp"
+  paper_url: "https://pubs.acs.org/doi/10.1021/acs.orglett.1c00609"
+  pdf_url: "/files/acs.orglett.1c00609.pdf"
+  bibtex: |
+    @article{weng2021latestage,
+      title   = {Late-Stage Photoredox C--H Amidation of N-Unprotected Indole Derivatives: Access to N-(Indol-2-yl)amides},
+      author  = {Weng, Yue and Ding, Bo and Liu, Yunqing and Song, Chunlan and Chan, Lo-Ying and Chiang, Chien-Wei},
+      journal = {Organic Letters},
+      volume  = {23},
+      number  = {7},
+      pages   = {2710--2714},
+      year    = {2021}
+    }
+
+- id: eurjoc-2019
+  title: "Selective Photoredox Trifluoromethylation of Tryptophan-Containing Peptides"
+  authors: "Bo Ding, Yue Weng, <strong>Yunqing Liu</strong>, Chunlan Song, Le Yin, Jiafan Yuan, Yanrui Ren, Aiwen Lei, Chien-Wei Chiang"
+  venue: "European Journal of Organic Chemistry, 2019, 46(12), 7596–7605"
+  venue_short: "EurJOC"
+  year: 2019
+  badge_type: "journal"
+  selected: false
+  topic: "chemistry"
+  image: "/images/papers/eurjoc-2019.webp"
+  paper_url: "https://chemistry-europe.onlinelibrary.wiley.com/doi/abs/10.1002/ejoc.201901572"
+  pdf_url: "/files/ejoc.201901572.pdf"
+  bibtex: |
+    @article{ding2019selective,
+      title   = {Selective Photoredox Trifluoromethylation of Tryptophan-Containing Peptides},
+      author  = {Ding, Bo and Weng, Yue and Liu, Yunqing and Song, Chunlan and Yin, Le and Yuan, Jiafan and Ren, Yanrui and Lei, Aiwen and Chiang, Chien-Wei},
+      journal = {European Journal of Organic Chemistry},
+      volume  = {2019},
+      number  = {46},
+      pages   = {7596--7605},
+      year    = {2019}
+    }
