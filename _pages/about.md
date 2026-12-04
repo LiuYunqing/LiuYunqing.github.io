@@ -152,7 +152,7 @@ redirect_from:
           <p class="exp-card__advisor">Advisors: <a href="https://wenqifan03.github.io/" target="_blank" rel="noopener noreferrer">Prof. Wenqi Fan</a> and <a href="https://www4.comp.polyu.edu.hk/~csqli/" target="_blank" rel="noopener noreferrer">Chair Prof. Qing Li</a></p>
         </div>
         <div class="exp-card__meta">
-          <span class="exp-card__period">2023.01 – Present</span>
+          <span class="exp-card__period">2023.01 – 2026.12</span>
         </div>
       </div>
     </div>
