@@ -18,7 +18,7 @@ redirect_from:
 
 <section class="intro-block">
   <p>
-    I am a <strong>Senior Researcher</strong> at <strong>Tencent</strong> (through the <em>Project UP Talent Program / 青云计划</em>) and a <strong>Ph.D.</strong> at the Department of Computing (COMP), The Hong Kong Polytechnic University (PolyU) <img class="inline-logo" src="/images/polyu_logo.png" alt="PolyU">, supervised by <a href="https://wenqifan03.github.io/" target="_blank" rel="noopener noreferrer">Prof. Wenqi Fan</a> and <a href="https://www4.comp.polyu.edu.hk/~csqli/" target="_blank" rel="noopener noreferrer">Chair Prof. Qing Li</a>.
+    I am a <strong>Senior Researcher</strong> at <strong>Tencent</strong> (through the <em>Project UP Talent Program</em>/青云计划) and a <strong>Ph.D.</strong> at the Department of Computing (COMP), The Hong Kong Polytechnic University (PolyU) <img class="inline-logo" src="/images/polyu_logo.png" alt="PolyU">, supervised by <a href="https://wenqifan03.github.io/" target="_blank" rel="noopener noreferrer">Prof. Wenqi Fan</a> and <a href="https://www4.comp.polyu.edu.hk/~csqli/" target="_blank" rel="noopener noreferrer">Chair Prof. Qing Li</a>.
   </p>
   <p>
     My research focuses on <strong>AI for Science</strong> (molecular and protein representation learning, geometric generative modeling), <strong>Quantitative Research</strong>, and <strong>Game Foundation Models</strong>. I welcome research collaborations and discussions — feel free to reach out via email.
