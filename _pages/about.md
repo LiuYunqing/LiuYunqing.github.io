@@ -104,23 +104,6 @@ redirect_from:
 
     <div class="exp-card">
       <div class="exp-card__logo">
-        <img src="/images/polyu_logo.png" alt="The Hong Kong Polytechnic University" loading="lazy" decoding="async">
-      </div>
-      <div class="exp-card__content">
-        <div class="exp-card__body">
-          <h3 class="exp-card__role">Research Assistant</h3>
-          <p class="exp-card__org">Department of Computing, The Hong Kong Polytechnic University</p>
-          <p class="exp-card__advisor">Advisors: <a href="https://wenqifan03.github.io/" target="_blank" rel="noopener noreferrer">Prof. Wenqi Fan</a> and <a href="https://www4.comp.polyu.edu.hk/~csqli/" target="_blank" rel="noopener noreferrer">Chair Prof. Qing Li</a></p>
-        </div>
-        <div class="exp-card__meta">
-          <span class="exp-card__period">2022.10 – 2023.01</span>
-          <span class="exp-card__loc">Hong Kong</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="exp-card">
-      <div class="exp-card__logo">
         <img src="/images/CAS_logo.png" alt="Institute of Software, CAS" loading="lazy" decoding="async">
       </div>
       <div class="exp-card__content">
